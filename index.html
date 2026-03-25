@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Peta Pulau Nias Lengkap</title>
+
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet-control-geocoder/dist/Control.Geocoder.css"/>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css"/>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- SIDEBAR -->
+  <div class="sidebar" id="sidebar">
+    <h1>🌍 Peta Nias</h1>
+    <p>Lengkap + Real Search</p>
+
+    <button class="toggle-btn" onclick="toggleSidebar()">☰</button>
+
+    <!-- SEARCH MANUAL -->
+    <input type="text" id="searchInput" placeholder="Cari wilayah lokal...">
+    <button onclick="cariLokasi()">🔍 Cari Lokal</button>
+
+    <!-- DAFTAR LOKASI -->
+    <div class="daftar-lokasi">
+      <p onclick="gotoLokasi('Kabupaten Nias')">1. Kabupaten Nias</p>
+      <p onclick="gotoLokasi('Kabupaten Nias Utara')">2. Nias Utara</p>
+      <p onclick="gotoLokasi('Kabupaten Nias Selatan')">3. Nias Selatan</p>
+      <p onclick="gotoLokasi('Kabupaten Nias Barat')">4. Nias Barat</p>
+      <p onclick="gotoLokasi('Kota Gunungsitoli')">5. Kota Gunungsitoli</p>
+    </div>
+
+    <div id="results"></div>
+  </div>
+
+  <!-- MAP -->
+  <div id="map"></div>
+
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/leaflet-control-geocoder/dist/Control.Geocoder.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
